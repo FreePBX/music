@@ -54,12 +54,12 @@ class Music implements \BMO {
 	 */
 	private const DISALLOWED_PLAYER_OPTIONS = [
 		'mpg123' => [
-			'long' => ['streamdump', 'wav', 'outfile', 'au', 'cdr', 'auth-file', 'fifo', 'network'],
-			'short' => ['w', 'O', '@'],
+			'long' => ['streamdump', 'wav', 'outfile', 'au', 'cdr', 'auth-file', 'fifo', 'network', 'output', 'audiodevice'],
+			'short' => ['w', 'O', '@', 'o', 'a'],
 		],
 		'mpg321' => [
-			'long' => ['streamdump', 'wav', 'outfile', 'au', 'cdr', 'auth-file', 'fifo', 'network'],
-			'short' => ['w', 'O', '@'],
+			'long' => ['streamdump', 'wav', 'outfile', 'au', 'cdr', 'auth-file', 'fifo', 'network', 'output', 'audiodevice'],
+			'short' => ['w', 'O', '@', 'o', 'a'],
 		],
 		'madplay' => [
 			'long' => ['output', 'raw'],
